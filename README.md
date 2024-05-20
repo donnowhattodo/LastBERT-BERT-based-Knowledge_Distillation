@@ -16,4 +16,3 @@ This repository demonstrates knowledge distillation to create a smaller, efficie
 4. **Training and Evaluation**: Uses the `Trainer` API from the Hugging Face Transformers library to handle training and evaluation.
 5. **Visualization**: Plots training and evaluation loss curves to visualize the performance over epochs.
 
-U
