@@ -1,6 +1,32 @@
 # BERT Knowledge Distillation
 
 This repository demonstrates knowledge distillation to create a smaller, efficient BERT model. By leveraging a pre-trained BERT model as the teacher, we distill its knowledge into a custom student BERT model. The goal is to achieve a lightweight model suitable for various NLP tasks without significantly compromising performance. The training is demonstrated using the Wikitext-2 & wikitext-4 dataset.
+# LastBERT Model Configuration
+
+| **Parameter**                    | **Value**      |
+|-----------------------------------|----------------|
+| **Model Architecture**            | BertForMaskedLM |
+| **Attention Dropout Probability** | 0.1            |
+| **Classifier Dropout**            | null           |
+| **Gradient Checkpointing**        | false          |
+| **Hidden Activation Function**    | gelu           |
+| **Hidden Dropout Probability**    | 0.1            |
+| **Hidden Layer Size**             | 384            |
+| **Initializer Range**             | 0.02           |
+| **Intermediate Layer Size**       | 3072           |
+| **Layer Norm Epsilon (eps)**      | 1e-12          |
+| **Max Position Embeddings**       | 512            |
+| **Model Type**                    | bert           |
+| **Attention Heads**               | 6              |
+| **Number of Hidden Layers**       | 6              |
+| **Pad Token ID**                  | 0              |
+| **Position Embedding Type**       | absolute       |
+| **Transformers Library Version**  | 4.42.4         |
+| **Type Vocab Size**               | 2              |
+| **Use Cache**                     | true           |
+| **Vocabulary Size**               | 30,522         |
+| **Total Parameters**              | **29 Million** |
+
 # Key Results
 
 ## Performance on GLUE Benchmark Datasets
