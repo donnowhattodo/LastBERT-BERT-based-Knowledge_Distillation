@@ -1,6 +1,20 @@
 # BERT Knowledge Distillation
 
-This repository demonstrates knowledge distillation to create a smaller, efficient BERT model. By leveraging a pre-trained BERT model as the teacher, we distill its knowledge into a custom student BERT model. The goal is to achieve a lightweight model suitable for various NLP tasks without significantly compromising performance. The training is demonstrated using the Wikitext-2 dataset.
+This repository demonstrates knowledge distillation to create a smaller, efficient BERT model. By leveraging a pre-trained BERT model as the teacher, we distill its knowledge into a custom student BERT model. The goal is to achieve a lightweight model suitable for various NLP tasks without significantly compromising performance. The training is demonstrated using the Wikitext-2 & wikitext-4 dataset.
+# Key Results
+
+## Performance on GLUE Benchmark Datasets
+
+| Dataset | Epoch | Accuracy | Precision | Recall | F1 Score | Other Metric |
+|---------|-------|----------|-----------|--------|----------|--------------|
+| MRPC    | 2     | 0.7108   | 0.7307    | 0.9140 | 0.8121   | -            |
+| SST-2   | 2     | 0.8211   | 0.8103    | 0.8468 | 0.8282   | -            |
+| CoLA    | 10    | 0.6913   | 0.726463  | 0.9307 | 0.8175   | 0.133207 (Matthews Corr.) |
+| QQP     | 3     | 0.8226   | 0.7315    | 0.8187 | 0.7727   | -            |
+| MNLI    | 3     | 0.7059   | 0.7067    | 0.7059 | 0.7062   | -            |
+| STS-B   | 6     | -        | -         | -      | -        | 0.3374 (Pearson), 0.3429 (Spearman) |
+
+
 
 ## Repository Structure
 
